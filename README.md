@@ -1,7 +1,8 @@
 ## Hello 🌎
 
 # I'm Robin, and I'm interested in: 
-Spatial and quantitative ecology, combining data science, remote sensing, spatial statistics, and visual storytelling to better understand wildlife and the natural world around us. 
+- Spatial and quantitative ecology, urban wildlife, habitat connectivity, and global change ecology.
+- I like combining data science, remote sensing, spatial statistics, and visual storytelling to better understand wildlife and the natural world around us. 
 
 ## I'm currently working on:
 - Post-fire riparian vegetation & watershed resilience
