@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hello 🌎
 
-<!--
-**robindoolin-eco/robindoolin-eco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# I'm Robin, and I'm interested in: 
+Spatial and quantitative ecology, combining data science, remote sensing, spatial statistics, and visual storytelling to better understand wildlife and the natural world around us. 
 
-Here are some ideas to get you started:
+## I'm currently working on:
+- Post-fire riparian vegetation & watershed resilience
+- Wildlife habitat connectivity & conservation mapping
+- Creating reproducible workflows in **ArcGIS Pro**, **Google Earth Engine**, **Python**, and **R**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- Coming soon!
+
+## Background
+- B.S. in Wildlife Ecology and Conservation from the University of Nevada, Reno, 2022
+- B.F.A. in Photography from California College of the Arts (and Crafts!), 2007
